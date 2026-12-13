@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**arturbstos/arturbstos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## MSc Business Analytics student at Nova SBE.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <a href="https://www.kaggle.com/arturbastos" target="_blank">
+    <img src="icons/kaggle.png" alt="Kaggle" height="40">
+  </a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/arturbstos" target="_blank">
+    <img src="icons/linkedin.png" alt="LinkedIn" height="40">
+  </a>&nbsp;&nbsp;
+  <a href="https://public.tableau.com/app/profile/arturbastos" target="_blank">
+    <img src="icons/tableau.png" alt="Tableau" height="40">
+  </a>
+</p>
